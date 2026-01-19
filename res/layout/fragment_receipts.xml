@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="start|top" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:background="@android:color/white" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:elevation="3.0dip">
+        <TextView android:textSize="10.0sp" android:gravity="start|top" android:layout_gravity="center_horizontal" android:id="@id/receiptContent" android:background="@android:color/white" android:paddingLeft="0.0dip" android:paddingTop="0.0dip" android:paddingRight="0.0dip" android:paddingBottom="8.0dip" android:layout_width="384.0px" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:layout_gravity="center_horizontal" android:id="@id/btnToggleReceipt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="Show Customer" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/btnPrint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="Print" />
+    <Button android:layout_gravity="center_horizontal" android:id="@id/btnClose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="Close" style="@style/Widget.Material3.Button.TextButton" />
+</LinearLayout>

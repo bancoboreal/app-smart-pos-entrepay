@@ -1,0 +1,49 @@
+.class public Lbr/com/aditum/data/v2/model/init/InitResponseCallback$Default;
+.super Ljava/lang/Object;
+.source "InitResponseCallback.java"
+
+# interfaces
+.implements Lbr/com/aditum/data/v2/model/init/InitResponseCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lbr/com/aditum/data/v2/model/init/InitResponseCallback;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "Default"
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 14
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public asBinder()Landroid/os/IBinder;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public onResponse(Lbr/com/aditum/data/v2/model/init/InitResponse;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+
+    return-void
+.end method
